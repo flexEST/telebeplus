@@ -6,6 +6,14 @@
 
 ## Azərbaycanca
 
+### BETA VERSİYA
+
+Tələbə+ hələ hazırlanır və rəsmi buraxılış baş tutmayıb. [Android üçün beta versiyanı yükləyib sınaqdan keçirə bilərsiniz](https://telebeplus.com/).
+
+> [!IMPORTANT]
+> **RƏSMİ BURAXILIŞADƏK BÜTÜN HESABLARA PULSUZ PREMIUM TƏQDİM OLUNUR.**
+> **BU MÜVƏQQƏTİ TƏKLİFDİR. ÖMÜRLÜK PREMIUM ZƏMANƏTİ VERİLMİR.**
+
 ### Tələbə+ haqqında
 
 Tələbə+ Azərbaycan universitetlərində oxuyan tələbələrin gündəlik işləri üçün Android tətbiqidir. Bir dərsin harada və nə vaxt keçirildiyini öyrənməkdən başlayıb həmin fənn üzrə imtahana hazırlaşmağa qədər bir çox işi eyni tətbiqdə görə bilərsiniz. Əsas əlaqələndirici hissə dərs cədvəlidir. Ora daxil etdiyiniz fənlər həftəlik görünüşdə, qayıb limitlərində və bir sıra hesablama alətlərində də istifadə olunur.
@@ -136,7 +144,7 @@ Profil kartında şəxsiyyət və təhsil məlumatlarını yoxlayın, şəkli ye
 
 ### Premium
 
-Tələbə+ Premium ödənişli abunə planıdır. Qiymətlər Azərbaycan manatı (AZN) ilə göstərilir.
+Beta müddətində Premium bütün hesablar üçün pulsuzdur. Aşağıda standart abunə planlarının qiymətləri Azərbaycan manatı (AZN) ilə göstərilir.
 
 | Müddət | Qiymət |
 | --- | ---: |
@@ -186,6 +194,14 @@ Saytda tətbiqin imkanları, Premium bölməsi, ilk addımlar, tez-tez verilən 
 <a id="en"></a>
 
 ## English
+
+### BETA VERSION
+
+Tələbə+ is still in development and has not officially launched. You can [download and try the Android beta](https://telebeplus.com/).
+
+> [!IMPORTANT]
+> **ALL ACCOUNTS GET FREE PREMIUM UNTIL THE OFFICIAL RELEASE.**
+> **THIS IS TEMPORARY. LIFETIME PREMIUM IS NOT GUARANTEED.**
 
 ### About Tələbə+
 
@@ -317,7 +333,7 @@ Select Azerbaijani, English or Russian for the interface and choose light, dark 
 
 ### Premium
 
-Tələbə+ Premium is a paid subscription plan. Prices are in Azerbaijani manat (AZN).
+Premium is free for all accounts during beta. The standard subscription prices below are listed in Azerbaijani manat (AZN).
 
 | Duration | Price |
 | --- | ---: |
@@ -367,6 +383,14 @@ The project website presents the app’s features, Premium overview, getting-sta
 <a id="ru"></a>
 
 ## Русский
+
+### БЕТА-ВЕРСИЯ
+
+Tələbə+ ещё разрабатывается и официально не выпущен. Вы можете [скачать и попробовать бета-версию для Android](https://telebeplus.com/).
+
+> [!IMPORTANT]
+> **ДО ОФИЦИАЛЬНОГО РЕЛИЗА PREMIUM БЕСПЛАТЕН ДЛЯ ВСЕХ АККАУНТОВ.**
+> **ЭТО ВРЕМЕННОЕ ПРЕДЛОЖЕНИЕ. ПОЖИЗНЕННЫЙ PREMIUM НЕ ГАРАНТИРУЕТСЯ.**
 
 ### О приложении Tələbə+
 
@@ -498,7 +522,7 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 ### Premium
 
-Tələbə+ Premium — платная подписка. Цены указаны в азербайджанских манатах (AZN).
+В период бета-тестирования Premium бесплатен для всех аккаунтов. Ниже указаны стандартные цены подписки в азербайджанских манатах (AZN).
 
 | Срок | Цена |
 | --- | ---: |
