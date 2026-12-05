@@ -136,7 +136,11 @@ Profil kartında şəxsiyyət və təhsil məlumatlarını yoxlayın, şəkli ye
 
 ### Premium
 
-Məhdud funksiyadan keçdikdə açılan pəncərə plan müddətlərini, qiymətləri və daxil olan imkanları göstərir. Aylıq, altı aylıq və illik variantları müqayisə etmək, şərtləri və məxfilik siyasətini oxumaq olar. Planın seçilməsi özlüyündə ödənişin tamamlandığını bildirmir.
+Tələbə+ Premium ödənişli abunədir. **Aylıq abunə: 5,89 AZN (Azərbaycan manatı).**
+
+Aktiv abunə bəzi imtahan qeydlərinə quiz və material əlavə etmək, onları paylaşmaq kimi Premium seçimlərə giriş verir. Qrup yoldaşları siyahısına giriş isə abunə ilə yanaşı qrup üzvlüyündən də asılıdır.
+
+Tətbiqin Premium ekranında aylıq, altı aylıq və illik planları, onların cari qiymətlərini və şərtlərini müqayisə edə bilərsiniz. Planı seçmək ödənişi tamamlamır.
 
 ### Tez-tez verilən suallar
 
@@ -300,7 +304,11 @@ Select Azerbaijani, English or Russian for the interface and choose light, dark 
 
 ### Premium
 
-The subscription sheet reached from restricted features lists benefits, terms and prices. Compare monthly, six-month and annual options and open the terms or privacy policy. Selecting a plan in the sheet does not by itself confirm a completed purchase.
+Tələbə+ Premium is a paid subscription. **Monthly subscription: 5.89 AZN (Azerbaijani manat).**
+
+An active subscription unlocks certain Premium options for linking quizzes and study materials to exam entries and sharing them. Access to the classmate directory also depends on group membership.
+
+Compare monthly, six-month, and annual plans, their current prices, and terms in the app’s Premium screen. Selecting a plan does not complete the purchase.
 
 ### Frequently asked questions
 
@@ -464,7 +472,11 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 ### Premium
 
-На экране подписки, который открывается из ограниченных разделов, перечислены возможности, сроки и цены. Можно сравнить варианты на месяц, полгода и год, открыть условия и политику конфиденциальности. Сам выбор плана в этом окне ещё не подтверждает совершение платежа.
+Tələbə+ Premium — платная подписка. **Подписка на месяц: 5,89 AZN (азербайджанских маната).**
+
+Активная подписка открывает некоторые Premium-функции: прикрепление тестов и учебных материалов к записям об экзаменах и возможность делиться ими. Доступ к списку одногруппников также зависит от участия в группе.
+
+На экране Premium в приложении можно сравнить планы на месяц, полгода и год, их текущие цены и условия. Выбор плана не завершает оплату.
 
 ### Частые вопросы
 
