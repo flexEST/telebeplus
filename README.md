@@ -52,6 +52,8 @@ Qayıb limitləri bölməsində hər fənn üzrə icazə verilən qayıb saatlar
 
 ### Elektron jurnal
 
+Jurnalda nümunə məlumatları deyil, universitetin rəsmi tələbə kabinetindəki real qeydlər göstərilir. Tətbiq kabinetlə sinxronlaşır və son uğurlu yeniləmənin vaxtını göstərir. Kabinetdə yeni qeyd yarandıqda o, növbəti uğurlu sinxronlaşmadan sonra tətbiqdə görünür.
+
 - **Qayıblar:** Dərsə davamiyyət və qayıb qeydlərinə tarix və məşğələ növü üzrə baxın. Toplanan qayıbı fənnin limiti ilə müqayisə edin.
 - **Aylıq nəticələr:** Fənn üzrə aylar üzrə daxil edilmiş ballara və əlçatan tapşırıq nəticələrinə baxın. Lazımi qiymətlər daxil edildikdə imtahanqabağı bal hesablanır.
 - **Yekun bal:** Universitetin açıqladığı fənn üzrə yekun ballara və mövcud bal bölgüsünə baxın. Hələ açıqlanmayan nəticə verilmiş bal kimi göstərilmir.
@@ -245,6 +247,8 @@ Absence Limits shows the allowed absence hours for each course and how absences 
 
 ### Electronic Journal
 
+The journal uses real records from your university’s official student portal, not sample data. The app syncs with the portal and shows the time of the last successful update. New portal records appear after the next successful sync.
+
 - **Absences:** Review attendance and absence records by date and class type. Compare recorded absences with each course’s limit.
 - **Monthly results:** See recorded scores by course and month, along with available assignment results. The pre-exam score is calculated once the required grades are in.
 - **Final grades:** View final course grades and the available score breakdown once your university publishes them. Unpublished results are distinct from recorded scores.
@@ -437,6 +441,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 В разделе лимитов указано, сколько часов можно пропустить по каждому предмету и как пропуски влияют на баллы.
 
 ### Электронный журнал
+
+В журнале отображаются реальные записи из официального личного кабинета студента, а не демонстрационные данные. Приложение синхронизируется с кабинетом и показывает время последнего успешного обновления. Новые записи появляются после следующей успешной синхронизации.
 
 - **Пропуски:** Просматривайте записи о посещаемости по датам и видам занятий. Сравнивайте накопленные пропуски с лимитом по каждому предмету.
 - **Результаты за месяц:** Смотрите выставленные баллы по предметам и месяцам, а также доступные результаты заданий. Предэкзаменационный балл рассчитывается после внесения необходимых оценок.
