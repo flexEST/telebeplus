@@ -86,8 +86,9 @@ Tətbiqin şərtlərinə əsasən, tətbiqdaxili ödəniş hazırda aktiv deyil.
 
 ### Ətraflı bələdçi
 
-<details>
-<summary><strong>İlk addımlar, cədvəl və qayıblar</strong></summary>
+Tətbiqin bütün bölmələri və onlardan necə istifadə etməli.
+
+### İlk addımlar, cədvəl və qayıblar
 
 #### İlk giriş və qeydiyyat
 
@@ -121,10 +122,8 @@ Qrup yoldaşını seçib onun paylaşdığı cədvələ əvvəlcədən baxın. B
 
 Qayıb limitləri bölməsində hər fənn üzrə icazə verilən qayıb saatları və qayıbların bala necə təsir etdiyi göstərilir.
 
-</details>
 
-<details>
-<summary><strong>İmtahanlar və öyrənmə alətləri</strong></summary>
+### İmtahanlar və öyrənmə alətləri
 
 #### İmtahan tarixləri
 
@@ -166,10 +165,8 @@ Təhsil haqqını və fənnin kredit sayını daxil etdikdə iki məbləğ gör�
 
 Dərs gününə ulduz verin və istəsəniz qısa qeyd yazın. Qiymətləndirmə həmin günün dərslərinə və vaxtına bağlıdır. Tətil, bazar günü və dərssiz gün üçün ayrıca izah görünür. Həftəlik müqayisədə şəxsi orta qiymətə, əlçatan olduqda isə qrupun ortalamasına və səs sayına baxın.
 
-</details>
 
-<details>
-<summary><strong>EST AI, qrup və gündəlik alətlər</strong></summary>
+### EST AI, qrup və gündəlik alətlər
 
 #### EST AI
 
@@ -211,10 +208,8 @@ Xəbər lentində elanlara baxın və maraqlandığınız yazını ətraflı oxu
 
 Bildiriş mərkəzində oxunmamışların sayını yoxlayın və tarixə görə qruplaşdırılmış qeydi açın. Dərs xatırlatmaları yaxınlaşan və başlayan dərsi, günün və sabahın cədvəlini, həmçinin imtahanı nəzərə alır. Telefonda xəbərdarlıq almaq üçün cihaz icazəsi və müvafiq bildiriş kateqoriyası aktiv olmalıdır.
 
-</details>
 
-<details>
-<summary><strong>Profil, dəstək və daha çox</strong></summary>
+### Profil, dəstək və daha çox
 
 #### Profil
 
@@ -252,7 +247,6 @@ Telefonun əsas ekranındakı cədvəl vidceti dərs başlamazdan əvvəl qalan 
 
 Saytda tətbiqin imkanları, Premium bölməsi, ilk addımlar, tez-tez verilən suallar və Android üçün yükləmə bölməsi təqdim olunur. Dil seçimi ilə Azərbaycan, ingilis və rus mətnləri arasında keçmək mümkündür. Telefonda tətbiqi quraşdırmamışdan əvvəl əsas bölmələrlə burada tanış ola bilərsiniz.
 
-</details>
 
 [Məxfilik siyasəti](https://telebeplus.com/privacy-policy/?lang=az) · [İstifadə şərtləri](https://telebeplus.com/terms-of-use/?lang=az)
 
@@ -322,8 +316,9 @@ The app’s terms state that in-app payments are not currently active. Selecting
 
 ### Full feature guide
 
-<details>
-<summary><strong>Getting started, schedules, and attendance</strong></summary>
+Explore every app screen and what you can do with it.
+
+### Getting started, schedules, and attendance
 
 #### Welcome, registration and sign-in
 
@@ -357,10 +352,8 @@ Choose a classmate to preview their available timetable. Using a shared schedule
 
 Absence Limits shows the allowed absence hours for each course and how absences affect the course score.
 
-</details>
 
-<details>
-<summary><strong>Exams and study tools</strong></summary>
+### Exams and study tools
 
 #### Exam dates
 
@@ -402,10 +395,8 @@ Enter tuition and subject credits to see two separate estimates. For tuition of 
 
 Rate a teaching day with stars and an optional short note. Availability depends on that day’s lessons and timing. Holidays, Sundays and days without classes have separate explanations. The weekly comparison shows your average and, where accessible, the group average and vote count.
 
-</details>
 
-<details>
-<summary><strong>EST AI, groups, and daily tools</strong></summary>
+### EST AI, groups, and daily tools
 
 #### EST AI
 
@@ -447,10 +438,8 @@ Browse announcements and open an item to read further. News cards show an image 
 
 Check the unread count and open date-grouped entries in the notification inbox. Lesson reminders cover upcoming and starting classes, today’s and tomorrow’s schedules, and exams. Delivery on the phone depends on device permission and the relevant notification category being enabled.
 
-</details>
 
-<details>
-<summary><strong>Profile, support, and more</strong></summary>
+### Profile, support, and more
 
 #### Profile
 
@@ -488,7 +477,6 @@ The home-screen timetable widget shows a countdown before class and progress whi
 
 The project website presents the app’s features, Premium overview, getting-started guide, FAQ and Android download section. Its language selector switches between Azerbaijani, English and Russian. It is a starting point for exploring the app before installing it on a phone.
 
-</details>
 
 [Privacy Policy](https://telebeplus.com/privacy-policy/?lang=en) · [Terms of Use](https://telebeplus.com/terms-of-use/?lang=en)
 
@@ -558,8 +546,9 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 ### Подробное руководство
 
-<details>
-<summary><strong>Первые шаги, расписание и посещаемость</strong></summary>
+Все разделы приложения и их возможности.
+
+### Первые шаги, расписание и посещаемость
 
 #### Первый вход и регистрация
 
@@ -593,10 +582,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 В разделе лимитов указано, сколько часов можно пропустить по каждому предмету и как пропуски влияют на баллы.
 
-</details>
 
-<details>
-<summary><strong>Экзамены и учебные инструменты</strong></summary>
+### Экзамены и учебные инструменты
 
 #### Даты экзаменов
 
@@ -638,10 +625,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 Оцените учебный день звёздами и при желании добавьте короткую заметку. Возможность поставить оценку зависит от расписания и времени. Для праздников, воскресений и дней без занятий предусмотрены пояснения. В недельном сравнении виден личный средний балл, а при наличии доступа — средний балл группы и число голосов.
 
-</details>
 
-<details>
-<summary><strong>EST AI, группы и ежедневные задачи</strong></summary>
+### EST AI, группы и ежедневные задачи
 
 #### EST AI
 
@@ -683,10 +668,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 В центре уведомлений виден счётчик непрочитанных и записи, сгруппированные по датам. Напоминания охватывают предстоящие и начинающиеся пары, расписание на сегодня и завтра, а также экзамены. Для получения сигналов на телефоне нужны разрешение устройства и включённая категория уведомлений.
 
-</details>
 
-<details>
-<summary><strong>Профиль, поддержка и другие функции</strong></summary>
+### Профиль, поддержка и другие функции
 
 #### Профиль
 
@@ -724,6 +707,5 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 На сайте представлены возможности приложения, обзор Premium, первые шаги, частые вопросы и раздел загрузки для Android. Переключатель языка позволяет читать сайт на азербайджанском, английском и русском. Здесь удобно познакомиться с приложением ещё до установки на телефон.
 
-</details>
 
 [Политика конфиденциальности](https://telebeplus.com/privacy-policy/?lang=ru) · [Условия использования](https://telebeplus.com/terms-of-use/?lang=ru)
