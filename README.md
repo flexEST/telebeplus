@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/telebeplus-icon.png" alt="Tələbə+ app icon" width="150">
+
 # Tələbə+
 
 **Dərs cədvəli, imtahan hazırlığı və tələbə həyatı bir tətbiqdə.**  
