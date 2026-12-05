@@ -46,9 +46,17 @@ Vaxt xətti dərsləri, tədbirləri və imtahanları günlər üzrə ardıcıll
 
 Qrup yoldaşını seçib onun paylaşdığı cədvələ əvvəlcədən baxın. Bu, öz cədvəlinizi doldurarkən eyni dərsləri təkrar yazmaq işini azalda bilər. Qrup seçilməyibsə, cədvəl paylaşılmayıbsa və ya cihazda baxmaq üçün nüsxə yoxdursa, səhifə səbəbi göstərir.
 
-### Qayıb limitləri və jurnal
+### Qayıb limitləri
 
-Limitlər səhifəsi hər fənn üçün icazə verilən qayıb saatlarını və daxil edilmiş bal qaydasını göstərir. Jurnal isə əlçatan qeydləri tarix və məşğələ növü üzrə açır. Burada iştirak, qayıb və digər statusları ayırmaq, ümumi qayıbı fənnin limiti ilə tutuşdurmaq olar. Jurnala icazəsi olmayan istifadəçi ayrıca giriş məlumatı görür.
+Qayıb limitləri bölməsində hər fənn üzrə icazə verilən qayıb saatları və qayıbların bala necə təsir etdiyi göstərilir.
+
+### Elektron jurnal
+
+- **Qayıblar:** Dərsə davamiyyət və qayıb qeydlərinə tarix və məşğələ növü üzrə baxın. Toplanan qayıbı fənnin limiti ilə müqayisə edin.
+- **Aylıq nəticələr:** Fənn üzrə aylar üzrə daxil edilmiş ballara və əlçatan tapşırıq nəticələrinə baxın. Lazımi qiymətlər daxil edildikdə imtahanqabağı bal hesablanır.
+- **Yekun bal:** Universitetin açıqladığı fənn üzrə yekun ballara və mövcud bal bölgüsünə baxın. Hələ açıqlanmayan nəticə verilmiş bal kimi göstərilmir.
+
+**Elektron jurnal bütün universitetlərdə deyil, yalnız dəstəklənən universitetlərdə əlçatandır. Universitetinizin əlavə edilməsini istəyirsinizsə, tətbiqin Dəstək bölməsindən administratorla əlaqə saxlayın.**
 
 ### İmtahan tarixləri
 
@@ -77,10 +85,6 @@ Tapşırığa fənn, başlıq, mətn, başlanğıc və son tarix, lazım gəlsə
 ### Yaddaş kartları
 
 Fənn üzrə dəst yaradın. Kartın önünə sualı, arxasına cavabı yazın, lazım gəlsə şəkil əlavə edin. Məşq zamanı cavabı açıb bildiyinizi və ya təkrar lazım olduğunu qeyd edin. Sonda bütün dəsti yenidən işləmək və ya yalnız çətinlik çəkdiyiniz kartlara qayıtmaq olar.
-
-### Jurnalda qiymətlər
-
-Aylıq nəticələr və yekun qiymətlər ayrı görünüşlərdə açılır. Fənnin aylıq qiymətləri tam daxil edildikdə imtahanqabağı bal hesablanır. Mövcud kurs tapşırıqlarının qiymətlərinə də baxmaq olar. Boş xana ilə verilmiş qiyməti fərqləndirmək nəticəni düzgün oxumağa kömək edir.
 
 ### ÜOMG kalkulyatoru
 
@@ -235,9 +239,17 @@ The timeline places lessons, events and exams in chronological order within each
 
 Choose a classmate to preview their available timetable. Using a shared schedule can save you re-entering common classes when setting up your own. The page distinguishes a missing group, an empty list and an offline device with no previously loaded copy.
 
-### Absence limits and academic journal
+### Absence limits
 
-Absence Limits lists each subject’s allowed hours and its configured point rule. The Journal opens the available records by date and session type. Attendance, absence and other statuses are distinguished so you can compare recorded absences with the subject allowance. Users without journal access see an explanation on a dedicated screen.
+Absence Limits shows the allowed absence hours for each course and how absences affect the course score.
+
+### Electronic Journal
+
+- **Absences:** Review attendance and absence records by date and class type. Compare recorded absences with each course’s limit.
+- **Monthly results:** See recorded scores by course and month, along with available assignment results. The pre-exam score is calculated once the required grades are in.
+- **Final grades:** View final course grades and the available score breakdown once your university publishes them. Unpublished results are distinct from recorded scores.
+
+**The Electronic Journal is available only at supported universities, not all universities. To request support for your university, contact the administrator through the app’s Support section.**
 
 ### Exam dates
 
@@ -266,10 +278,6 @@ An assignment can include its subject, title, instructions, start and end dates,
 ### Flashcards
 
 Create a deck for a subject. Put the prompt on the front and the answer on the back, with an optional image. During study, reveal the answer and mark whether you knew it. At the end you can repeat the entire deck or revisit only the cards you missed.
-
-### Grades in the journal
-
-The journal has separate views for monthly results and final grades. Once all monthly grades for a subject are present, it calculates the pre-exam score. Available course assessments appear with their individual grades. An empty entry is distinguishable from a recorded score.
 
 ### Weighted average calculator
 
@@ -424,9 +432,17 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 Выберите одногруппника, чтобы предварительно просмотреть его расписание. Общее расписание помогает избежать повторного ввода одинаковых пар. Страница отдельно поясняет, когда группа не выбрана, список пуст или на устройстве нет сохранённой копии для просмотра без сети.
 
-### Лимиты пропусков и журнал
+### Лимиты пропусков
 
-В разделе лимитов указаны допустимые часы пропуска по каждому предмету и заданное правило списания баллов. Журнал показывает доступные записи по датам и видам занятий. Отметки присутствия, отсутствия и других состояний позволяют сравнить накопленные пропуски с лимитом. Если доступ к журналу ограничен, открывается отдельный экран с пояснением.
+В разделе лимитов указано, сколько часов можно пропустить по каждому предмету и как пропуски влияют на баллы.
+
+### Электронный журнал
+
+- **Пропуски:** Просматривайте записи о посещаемости по датам и видам занятий. Сравнивайте накопленные пропуски с лимитом по каждому предмету.
+- **Результаты за месяц:** Смотрите выставленные баллы по предметам и месяцам, а также доступные результаты заданий. Предэкзаменационный балл рассчитывается после внесения необходимых оценок.
+- **Итоговые оценки:** Смотрите итоговые оценки и доступную разбивку баллов после их публикации университетом. Неопубликованный результат отличается от выставленной оценки.
+
+**Электронный журнал доступен только в поддерживаемых университетах. Если хотите добавить свой университет, свяжитесь с администратором через раздел «Поддержка» в приложении.**
 
 ### Даты экзаменов
 
@@ -455,10 +471,6 @@ Tələbə+ — приложение для Android, рассчитанное н�
 ### Учебные карточки
 
 Создайте колоду по предмету. На лицевой стороне запишите вопрос, на обратной — ответ, при желании добавьте изображение. Во время тренировки откройте ответ и отметьте, знали ли вы его. В конце можно повторить всю колоду или вернуться только к карточкам, вызвавшим затруднения.
-
-### Оценки в журнале
-
-Для ежемесячных результатов и итоговых оценок предусмотрены разные представления. Когда выставлены все месячные оценки по дисциплине, рассчитывается предэкзаменационный балл. Также можно посмотреть оценки за отдельные задания курса. Пустая ячейка отличается от выставленной оценки.
 
 ### Калькулятор средневзвешенного балла
 
