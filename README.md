@@ -53,6 +53,8 @@ Tələbə+ Azərbaycan universitetlərində oxuyan tələbələrin gündəlik i�
 
 ### Elektron jurnal
 
+<p><a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg" alt="Electronic Journal" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg" alt="Monthly Results" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg" alt="Final Grades" width="170"></a></p>
+
 Jurnalda nümunə məlumatları deyil, universitetin rəsmi tələbə kabinetindəki real qeydlər göstərilir. Tətbiq kabinetlə sinxronlaşır və son uğurlu yeniləmənin vaxtını göstərir. Kabinetdə yeni qeyd yarandıqda o, növbəti uğurlu sinxronlaşmadan sonra tətbiqdə görünür.
 
 - **Qayıblar:** Dərsə davamiyyət və qayıb qeydlərinə tarix və məşğələ növü üzrə baxın. Toplanan qayıbı fənnin limiti ilə müqayisə edin.
@@ -98,17 +100,25 @@ Başlanğıc ekranında yeni hesab yaratmaq və ya mövcud hesaba daxil olmaq ol
 
 #### Ana səhifə və fənn kartı
 
+<a href="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg"><img src="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg" alt="Home" width="200"></a>
+
 Ana səhifədə bugünkü dərslər, cari və ya növbəti dərsə aid vaxt göstəricisi və semestr təqvimi görünür. Təqvimdə dərs, bayram və tədbir günlərinin işarələri fərqlənir. Fənn kartını açanda müəllimi, keçilmiş və qalan saatları, qayıb limitini və həmin fənnin təqvimdə hansı günlərə düşdüyünü görə bilərsiniz.
 
 #### Menyu
+
+<a href="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="Menu (Overview)" width="200"></a>
 
 Aşağı naviqasiya ana səhifə, menyu, AI, qrup və profil arasında keçid verir. Menyuda aləti adı ilə axtara bilərsiniz. Redaktə rejimi tez-tez istifadə etdiyiniz bölmələrin yerini dəyişməyə imkan verir. İlkin düzülüşü bərpa etmək üçün sıfırlama əmri var.
 
 #### Cədvəlin yaradılması və redaktəsi
 
+<a href="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Schedule Editor" width="200"></a>
+
 Əvvəl fənləri və müəllimləri daxil edin. Sonra fənn saatlarını, qayıb limitlərini və tətbiq olunan bal qaydalarını göstərin. Üst və alt həftə üçün dərsləri günlərə yerləşdirin. Hər dərsdə müəllim, məşğələ növü, saat və otaq seçilir. Həftələr oxşardırsa, üst həftənin dərslərini köçürüb fərqli günləri dəyişmək olar.
 
 #### Həftəlik cədvəl
+
+<a href="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg"><img src="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg" alt="Weekly Schedule" width="200"></a>
 
 Üst və alt həftə arasında keçərək hər günün dərs siyahısını müqayisə edin. Mühazirə, seminar və laboratoriya məşğələlərini, müəllimləri və saatları burada yoxlamaq rahatdır. Başqasının cədvəlinə baxanda başlıq bunun kimə aid olduğunu bildirir.
 
@@ -118,9 +128,13 @@ Vaxt xətti dərsləri, tədbirləri və imtahanları günlər üzrə ardıcıll
 
 #### Qrupun cədvəlləri
 
+<a href="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="All Schedules" width="200"></a>
+
 Qrup yoldaşını seçib onun paylaşdığı cədvələ əvvəlcədən baxın. Bu, öz cədvəlinizi doldurarkən eyni dərsləri təkrar yazmaq işini azalda bilər. Qrup seçilməyibsə, cədvəl paylaşılmayıbsa və ya cihazda baxmaq üçün nüsxə yoxdursa, səhifə səbəbi göstərir.
 
 #### Qayıb limitləri
+
+<a href="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg"><img src="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg" alt="Absence Limits" width="200"></a>
 
 Qayıb limitləri bölməsində hər fənn üzrə icazə verilən qayıb saatları və qayıbların bala necə təsir etdiyi göstərilir.
 
@@ -128,6 +142,8 @@ Qayıb limitləri bölməsində hər fənn üzrə icazə verilən qayıb saatlar
 ### İmtahanlar və öyrənmə alətləri
 
 #### İmtahan tarixləri
+
+<a href="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="Exam Dates (Overview)" width="200"></a>
 
 İmtahan qeydində bir və ya bir neçə fənni, imtahan növünü, tarixini, saatını və otağını göstərin. Detallar ekranından əlaqələndirilmiş quiz və materiallara keçmək mümkündür. Müəllif öz qeydini dəyişə və silə bilər. Bəzi əlaqələndirmə və paylaşma seçimləri abunə vəziyyətindən asılıdır.
 
@@ -137,9 +153,13 @@ Qarşıdakı və keçmiş imtahanlar ayrı görünür. İmtahanı açıb hazırl
 
 #### İmtahan materialları
 
+<a href="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg"><img src="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg" alt="Exam Materials" width="200"></a>
+
 Qrup üçün və hamı üçün olan materialları axtarın. Material kartında müəllif, fayllar və varsa əlaqəli quiz göstərilir. Seçilmişlərə əlavə etmək materialı sonra tapmağa, cihaza yükləmək isə bağlantısız açmağa xidmət edir. Profil bölməsində müəllifin yükləmələri, saxlanmış materiallar və göndərilən müraciətlərin baxılma vəziyyəti görünür.
 
 #### Quiz kataloqu, məşq və nəticələr
+
+<a href="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg"><img src="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg" alt="Quizzes (Question)" width="200"></a>
 
 Quiz seçdikdən sonra öyrənmə və ya imtahan rejiminə keçin. Bütün sualları, təsadüfi seçimi, bir hissəni və ya konkret nömrələri işləmək olar. Sıra, vaxt limiti və cavabların nə vaxt yoxlanacağı tənzimlənir. Suallara çoxvariantlı seçim, uyğunlaşdırma və kod tapşırıqları da daxildir. Nəticədə doğru, səhv və buraxılmış sualları nəzərdən keçirin. Profil cəhdləri, orta və ən yaxşı nəticəni, saxlanmış və yüklənmiş quizləri bir yerə yığır.
 
@@ -149,6 +169,8 @@ Quiz hazırlamaq üçün fənni göstərin, faylları əlavə edin və lazım g�
 
 #### Sərbəst işlər
 
+<a href="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg"><img src="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg" alt="Assignments" width="200"></a>
+
 Tapşırığa fənn, başlıq, mətn, başlanğıc və son tarix, lazım gəlsə fayllar əlavə edin. Hamısına və ya öz işlərinizə baxın, axtarışdan istifadə edin və tamamladığınız işi işarələyin. Detallar pəncərəsində məzmun, müəllif və əlçatan əlavələr görünür. Şəxsi işlər, yerli nüsxələr və oflayn yükləmələr ayrıca işarələnir.
 
 #### Yaddaş kartları
@@ -157,13 +179,19 @@ Fənn üzrə dəst yaradın. Kartın önünə sualı, arxasına cavabı yazın, 
 
 #### ÜOMG kalkulyatoru
 
+<a href="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg"><img src="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg" alt="GPA Calculator" width="200"></a>
+
 Hər fənnin kreditini və qiymətini yazın. ÜOMG hesaba daxil olan hər qiymətin kreditinə vurulması, nəticələrin toplanması və ümumi kreditə bölünməsi ilə hesablanır. Buna görə eyni bal dəyişikliyi daha çox kreditli fənndə ortalamaya daha çox təsir edir. Daxil edilmiş rəqəmləri təmizləmək üçün təsdiq tələb olunur.
 
 #### Kredit və ödəniş hesablaması
 
+<a href="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg"><img src="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg" alt="Course Credits" width="200"></a>
+
 Təhsil haqqını və fənnin kredit sayını daxil etdikdə iki məbləğ görünür. Məsələn, 2400 AZN və 6 kredit üçün tətbiq fənnin ümumi haqqını 240 AZN, imtahan haqqını 60 AZN hesablayır. Öz məlumatlarınızla işləmək və əlçatan olduqda qrup yoldaşının rəqəmlərini götürmək mümkündür.
 
 #### Günün qiymətləndirilməsi
+
+<a href="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg"><img src="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg" alt="Daily Rating" width="200"></a>
 
 Dərs gününə ulduz verin və istəsəniz qısa qeyd yazın. Qiymətləndirmə həmin günün dərslərinə və vaxtına bağlıdır. Tətil, bazar günü və dərssiz gün üçün ayrıca izah görünür. Həftəlik müqayisədə şəxsi orta qiymətə, əlçatan olduqda isə qrupun ortalamasına və səs sayına baxın.
 
@@ -172,9 +200,13 @@ Dərs gününə ulduz verin və istəsəniz qısa qeyd yazın. Qiymətləndirmə
 
 #### EST AI
 
+<a href="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg"><img src="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg" alt="AI Assistant" width="200"></a>
+
 Söhbətə təklif olunan sualla başlayın və ya öz sualınızı yazın. Şəkil, dəstəklənən fayl və səs əlavə etmək mümkündür. Tarixçədə əvvəlki söhbəti axtarın, yeni söhbət açın və ya köhnəsini silin. Göstərici gün üçün qalan istifadə sayını bildirir. Səs yazmaq üçün mikrofon icazəsi lazımdır.
 
 #### Qrup söhbəti və söhbət məlumatı
+
+<a href="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg"><img src="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg" alt="Group Chat (Conversation)" width="200"></a>
 
 Qatılma ekranında qaydalarla tanış olduqdan sonra əlçatan qrup söhbətini açın. Mesaja cavab vermək, mətni köçürmək, şəkil, səs, fayl və quiz göndərmək mümkündür. Axtarış köhnə mesajları tapır. Mesaj məlumatında onu kimin gördüyünə, qrup məlumatında isə üzvlərə və ortaq mediaya baxmaq olar. Silmə seçimləri və şikayət forması mesajın kimə aid olduğundan asılıdır.
 
@@ -184,6 +216,8 @@ Qrup üzvlərini axtarın və şəxsin profil kartını açın. Kartda ad, istif
 
 #### Görüləcək işlər
 
+<a href="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg"><img src="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg" alt="To-do List" width="200"></a>
+
 Tapşırığa başlıq, qeyd, lazım gəlsə başlanğıc və bitmə vaxtı əlavə edin. Bütün, aktiv, tamamlanmış və vaxtı təyin olunmuş işlər arasında keçin. Gecikmiş və vaxtsız işlər ayrıca işarələnir. Tapşırığı tamamlanmış kimi qeyd etmək, redaktə etmək və təsdiqdən sonra silmək olar.
 
 #### Tədbirlər
@@ -192,21 +226,31 @@ Tədbirə ad verin, gününü, başlanğıc və bitmə vaxtını seçin. Növ, m
 
 #### Büdcə və əməliyyat redaktoru
 
+<a href="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg"><img src="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg" alt="Student Budget" width="200"></a>
+
 Gəlir və xərci məbləğ, ad, kateqoriya və tarixlə qeyd edin. Ay üzrə və ya bütün dövr üçün balansı yoxlayın. Kateqoriyalar üzrə bölgü pulun əsasən hara getdiyini göstərir. Aylıq limit təyin etdikdə qalan və ya artıq xərclənmiş məbləğ görünür. Keçmiş əməliyyatı axtarıb düzəltmək və ya silmək mümkündür.
 
 #### Hava
+
+<a href="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg"><img src="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg" alt="Weather Forecast" width="200"></a>
 
 Universitetlə əlaqəli şəhərin cari temperaturuna, hava şəraitinə və günün ən aşağı və yüksək temperaturuna baxın. Günü seçdikdə həmin günün saatlıq proqnozu açılır. Qrafikdə saatlar üzrə dəyişmə ilə beş günlük görünüş arasında keçmək olar.
 
 #### Riyaziyyat oyunu
 
+<a href="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg"><img src="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg" alt="Math Game (Gameplay)" width="200"></a>
+
 Vaxt bitməmiş göstərilən misalın düzgün cavabını seçin. Oyun 50 səviyyədən ibarətdir. Səhv cavab və ya vaxtın bitməsi cəhdi başa çatdırır. Nəticədə çatdığınız səviyyə, düzgün cavabların sayı və şəxsi rekord görünür. Yeni cəhdə nəticə ekranından başlamaq olar.
 
 #### Xəbərlər
 
+<a href="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="News" width="200"></a>
+
 Xəbər lentində elanlara baxın və maraqlandığınız yazını ətraflı oxumaq üçün açın. Kartlarda mövcud olduqda şəkil və nişan göstərilir. Bağlantı olmayanda əvvəllər alınan xəbərlər görünə bilər. Boş lentlə xəbər yüklənərkən baş vermiş xəta üçün ayrı mesajlar var.
 
 #### Bildirişlər və xatırlatmalar
+
+<a href="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="Notifications" width="200"></a>
 
 Bildiriş mərkəzində oxunmamışların sayını yoxlayın və tarixə görə qruplaşdırılmış qeydi açın. Dərs xatırlatmaları yaxınlaşan və başlayan dərsi, günün və sabahın cədvəlini, həmçinin imtahanı nəzərə alır. Telefonda xəbərdarlıq almaq üçün cihaz icazəsi və müvafiq bildiriş kateqoriyası aktiv olmalıdır.
 
@@ -219,9 +263,13 @@ Profil kartında şəxsiyyət və təhsil məlumatlarını yoxlayın, şəkli ye
 
 #### Ayarlar və hesabın idarə olunması
 
+<a href="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg"><img src="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg" alt="Settings" width="200"></a>
+
 İnterfeys dilini Azərbaycan, ingilis və rus dilləri arasında dəyişin. Açıq, tünd və ya sistem mövzusunu seçin. Bildirişləri ümumi açarla və ya kateqoriya üzrə tənzimləyin. Hesab bölməsində şifrəni dəyişmək və hesabın silinməsi prosesinə başlamaq mümkündür. Silmə bir neçə təsdiq addımından keçir.
 
 #### Tez-tez verilən suallar
+
+<a href="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg"><img src="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg" alt="FAQ" width="200"></a>
 
 Sualları cədvəl, hesab, qrup, texniki mövzular və AI üzrə nəzərdən keçirin və ya axtarışa açar söz yazın. Cavabı oxumaq üçün sualı genişləndirin. Uyğun cavab tapılmadıqda həmin bölmədən dəstəyə keçmək mümkündür.
 
@@ -231,13 +279,19 @@ Tez əlaqə seçimlərindən istifadə edin və ya tətbiqdaxili formaya müraci
 
 #### Haqqımızda
 
+<a href="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg"><img src="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg" alt="About" width="200"></a>
+
 Bu səhifə Tələbə+ layihəsinin yaranma hekayəsini, məqsədini və dəyərlərini izah edir. Əsas imkanların xülasəsi, versiya məlumatı və əlaqə bölməsi burada toplanıb. Buradan dəstəyə, istifadə şərtlərinə və məxfilik siyasətinə keçə bilərsiniz.
 
 #### Məxfilik siyasəti
 
+<a href="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Privacy Policy" width="200"></a>
+
 Siyasət hesab və təhsil məlumatlarını, qrup söhbətini, AI ilə yazışmanı, cihaz icazələrini və şikayətlərin idarəsini izah edir. Məlumatın saxlanması, təhlükəsizliyi və istifadəçi hüquqları ayrıca bölmələrdə verilir. Məlumatınızla bağlı sualla dəstəyə keçə bilərsiniz.
 
 #### İstifadə şərtləri
+
+<a href="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Terms of Use" width="200"></a>
 
 Şərtlərdə hesabın yaradılması, pulsuz və Premium imkanlar, istifadəçi materialları və qrup davranış qaydaları izah olunur. Həmçinin quiz və imtahan materialları, müəllif hüquqları, moderasiya və hesab məhdudiyyətləri barədə bölmələr var. Sənəddən məxfilik siyasətini də açmaq olur.
 
@@ -282,6 +336,8 @@ Tələbə+ is an Android app for everyday student life at Azerbaijani universiti
 <a id="en-journal"></a>
 
 ### Electronic Journal
+
+<p><a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg" alt="Elektron jurnal" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg" alt="Aylıq nəticələr" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg" alt="Yekun bal" width="170"></a></p>
 
 The journal uses real records from your university’s official student portal, not sample data. The app syncs with the portal and shows the time of the last successful update. New portal records appear after the next successful sync.
 
@@ -328,17 +384,25 @@ The welcome screen offers registration and sign-in. A new account may need email
 
 #### Home and subject details
 
+<a href="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg"><img src="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg" alt="Ana səhifə" width="200"></a>
+
 Home shows today’s classes, timing for the current or next lesson, and a semester calendar with distinct markers for teaching days, holidays and events. Open a subject card to see the teacher, completed and remaining hours, the absence allowance and the dates on which that subject appears.
 
 #### Menu
+
+<a href="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="Menyu (İcmal)" width="200"></a>
 
 The bottom navigation connects Home, Menu, AI, Group and Profile. Search the menu by name to find a tool. Edit mode lets you rearrange shortcuts around the ones you use most. A reset restores their original arrangement.
 
 #### Timetable editor
 
+<a href="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Cədvəli redaktə et" width="200"></a>
+
 Start with subjects and teachers, then enter subject hours, absence allowances and any point deductions. Arrange classes by day for each of the two alternating weeks. Each lesson has a teacher, session type, time and room. If the weeks are similar, copy the upper week and adjust only the sessions that differ.
 
 #### Weekly timetable
+
+<a href="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg"><img src="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg" alt="Həftəlik cədvəl" width="200"></a>
 
 Switch between upper and lower weeks to compare the classes on a given weekday. Use this view to check lectures, seminars, labs, teachers and times together. When viewing another student’s schedule, the heading identifies whose timetable is open.
 
@@ -348,9 +412,13 @@ The timeline places lessons, events and exams in chronological order within each
 
 #### Group timetables
 
+<a href="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Bütün cədvəllər" width="200"></a>
+
 Choose a classmate to preview their available timetable. Using a shared schedule can save you re-entering common classes when setting up your own. The page distinguishes a missing group, an empty list and an offline device with no previously loaded copy.
 
 #### Absence limits
+
+<a href="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg"><img src="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg" alt="Qayıb limitləri" width="200"></a>
 
 Absence Limits shows the allowed absence hours for each course and how absences affect the course score.
 
@@ -358,6 +426,8 @@ Absence Limits shows the allowed absence hours for each course and how absences 
 ### Exams and study tools
 
 #### Exam dates
+
+<a href="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="İmtahan tarixləri (İcmal)" width="200"></a>
 
 An exam entry can cover one or several subjects and includes its type, date, time and room. Open the detail screen to reach linked quizzes and materials. The author can edit or delete an entry. Some linking and sharing options depend on subscription access.
 
@@ -367,9 +437,13 @@ Upcoming and past exams are listed separately. Open an exam to set a preparation
 
 #### Exam materials library
 
+<a href="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg"><img src="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg" alt="İmtahan materialları" width="200"></a>
+
 Search the group and public collections. Each material opens to its author, files and linked quiz when available. Bookmark an item to find it again or download its files to open them offline. The library profile separates uploads, saved items, installed copies and submission requests, including their review status.
 
 #### Quiz catalogue, practice and results
+
+<a href="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg"><img src="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg" alt="Quizlər (Sual)" width="200"></a>
 
 Choose learning or exam mode after opening a quiz. Work through all questions, a random sample, one part or specific question numbers. Configure order, time limit and when feedback appears. Supported formats include multiple selection, matching and code questions. Review correct, incorrect and skipped answers afterward. The quiz profile brings together attempts, average and best scores, bookmarks and downloaded quizzes.
 
@@ -379,6 +453,8 @@ Submit source files with a subject and an optional note. My Quizzes shows the su
 
 #### Independent assignments
 
+<a href="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg"><img src="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg" alt="Sərbəst işlər" width="200"></a>
+
 An assignment can include its subject, title, instructions, start and end dates, and attachments. Search all available work or filter to your own, then mark finished tasks as done. The detail sheet shows the author, content and accessible files. Badges identify private work, local entries and offline downloads.
 
 #### Flashcards
@@ -387,13 +463,19 @@ Create a deck for a subject. Put the prompt on the front and the answer on the b
 
 #### Weighted average calculator
 
+<a href="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg"><img src="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg" alt="ÜOMG hesablaması" width="200"></a>
+
 Enter each subject’s credits and grade. The calculator multiplies each included grade by its credits, sums the products and divides by the total included credits. Changing a grade in a higher-credit subject therefore has a larger effect on the average. Clearing the entries requires confirmation.
 
 #### Credit and fee calculator
 
+<a href="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg"><img src="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg" alt="Fənn kreditləri" width="200"></a>
+
 Enter tuition and subject credits to see two separate estimates. For tuition of 2,400 AZN and a six-credit subject, the app calculates a subject fee of 240 AZN and an exam fee of 60 AZN. You can enter your own figures or copy a classmate’s available data.
 
 #### Daily rating
+
+<a href="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg"><img src="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg" alt="Günün reytinqi" width="200"></a>
 
 Rate a teaching day with stars and an optional short note. Availability depends on that day’s lessons and timing. Holidays, Sundays and days without classes have separate explanations. The weekly comparison shows your average and, where accessible, the group average and vote count.
 
@@ -402,9 +484,13 @@ Rate a teaching day with stars and an optional short note. Availability depends 
 
 #### EST AI
 
+<a href="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg"><img src="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg" alt="Süni intellekt köməkçisi" width="200"></a>
+
 Start with a suggested prompt or write your own question. You can attach an image, a supported file or a voice recording. Search the history to return to an earlier conversation, start a new one or delete an old one. A counter shows the remaining daily allowance. Voice recording requires microphone permission.
 
 #### Group chat and chat information
+
+<a href="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg"><img src="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg" alt="Qrup söhbəti (Söhbət)" width="200"></a>
 
 Read the joining terms to enter an available group chat. Reply to a message, copy its text or share an image, recording, file or quiz. Search helps retrieve earlier messages. Message information shows read status, while group information gathers members and shared media. Available deletion and reporting actions depend on whose message you selected.
 
@@ -414,6 +500,8 @@ Search the group roster and open a member’s profile card for their name, usern
 
 #### To-do list
 
+<a href="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg"><img src="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg" alt="Tapşırıqlar" width="200"></a>
+
 Give a task a title, a note and optional start and end times. Switch between all, active, completed and timed tasks. Overdue tasks and those without a time carry different labels. Mark tasks complete, edit their details or confirm deletion when a task is no longer needed.
 
 #### Events
@@ -422,21 +510,31 @@ Name the event and choose its date, start time and end time. Type, location and 
 
 #### Budget and transaction editor
 
+<a href="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg"><img src="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg" alt="Tələbə büdcəsi" width="200"></a>
+
 Record income or an expense with an amount, name, category and date. Check the balance for a selected month or across all entries. The category breakdown shows where spending is concentrated. Set a monthly limit to see the remaining allowance or overspend. Search earlier transactions to correct or delete one.
 
 #### Weather
+
+<a href="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg"><img src="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg" alt="Hava proqnozu" width="200"></a>
 
 Check current conditions, temperature and daily lows and highs for the city associated with your university. Select a day to inspect its hourly forecast. The chart switches between hourly temperatures and a five-day view.
 
 #### Math game
 
+<a href="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg"><img src="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg" alt="Riyaziyyat oyunu (Oyun gedişi)" width="200"></a>
+
 Choose the correct result before the timer expires. The game spans 50 levels. A wrong answer or a timeout ends the run. The result screen shows the level reached, correct answers and your personal best, with an option to try again.
 
 #### News
 
+<a href="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Xəbərlər" width="200"></a>
+
 Browse announcements and open an item to read further. News cards show an image and badge when available. Previously loaded news may remain visible offline. The page distinguishes an empty feed from an error while fetching it.
 
 #### Notification inbox and reminders
+
+<a href="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="Bildirişlər" width="200"></a>
 
 Check the unread count and open date-grouped entries in the notification inbox. Lesson reminders cover upcoming and starting classes, today’s and tomorrow’s schedules, and exams. Delivery on the phone depends on device permission and the relevant notification category being enabled.
 
@@ -449,9 +547,13 @@ Review your identity and academic details, update your picture and choose your g
 
 #### Settings and account management
 
+<a href="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg"><img src="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg" alt="Parametrlər" width="200"></a>
+
 Select Azerbaijani, English or Russian for the interface and choose light, dark or system appearance. Manage notifications with the master switch or by category. Account management includes password changes and account deletion. Deletion goes through multiple confirmation steps.
 
 #### Frequently asked questions
+
+<a href="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg"><img src="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg" alt="Tez-tez verilən suallar" width="200"></a>
 
 Browse questions about schedules, accounts, groups, technical issues and AI, or search by keyword. Expand a question to read its answer. If the available answers do not resolve your issue, continue to support from the same section.
 
@@ -461,13 +563,19 @@ Use a quick contact option or fill in the in-app form with the category, your em
 
 #### About the project
 
+<a href="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg"><img src="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg" alt="Haqqımızda" width="200"></a>
+
 Read the project’s story, mission and values alongside a summary of its main features and version information. The contact section connects this introduction to support, the terms of use and the privacy policy.
 
 #### Privacy policy
 
+<a href="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Məxfilik siyasəti" width="200"></a>
+
 The policy covers account and academic information, group chats, assistant conversations, device permissions and reports. Separate sections explain retention, security and user rights. A support link is available for questions about your information.
 
 #### Terms of use
+
+<a href="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="İstifadə şərtləri" width="200"></a>
 
 The terms cover account creation, free and Premium features, user contributions and community conduct. Further sections address quizzes and exam materials, intellectual property, moderation and account restrictions. The privacy policy can be opened from this document.
 
@@ -512,6 +620,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 <a id="ru-journal"></a>
 
 ### Электронный журнал
+
+<p><a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB.jpg" alt="Электронный журнал" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Monthly%20Results%20-%20Ayl%C4%B1q%20n%C9%99tic%C9%99l%C9%99r%20-%20%D0%A0%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D1%8B%20%D0%B7%D0%B0%20%D0%BC%D0%B5%D1%81%D1%8F%D1%86.jpg" alt="Результаты за месяц" width="170"></a> <a href="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg"><img src="./screenshots/Electronic%20Journal%20-%20Elektron%20jurnal%20-%20%D0%AD%D0%BB%D0%B5%D0%BA%D1%82%D1%80%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9%20%D0%B6%D1%83%D1%80%D0%BD%D0%B0%D0%BB/Final%20Grades%20-%20Yekun%20bal%20-%20%D0%98%D1%82%D0%BE%D0%B3%D0%BE%D0%B2%D1%8B%D0%B5%20%D0%BE%D1%86%D0%B5%D0%BD%D0%BA%D0%B8.jpg" alt="Итоговые оценки" width="170"></a></p>
 
 В журнале отображаются реальные записи из официального личного кабинета студента, а не демонстрационные данные. Приложение синхронизируется с кабинетом и показывает время последнего успешного обновления. Новые записи появляются после следующей успешной синхронизации.
 
@@ -558,17 +668,25 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Главная и карточка предмета
 
+<a href="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg"><img src="./screenshots/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F/Home%20-%20Ana%20s%C9%99hif%C9%99%20-%20%D0%93%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F.jpg" alt="Главная" width="200"></a>
+
 На главной видны занятия на сегодня, время до начала или окончания ближайшей пары и календарь семестра. Учебные дни, праздники и события отмечены по-разному. В карточке предмета указаны преподаватель, пройденные и оставшиеся часы, лимит пропусков и даты занятий по этой дисциплине.
 
 #### Меню
+
+<a href="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Menu%20-%20Menyu%20-%20%D0%9C%D0%B5%D0%BD%D1%8E/Menu%20%28Overview%29%20-%20Menyu%20%28%C4%B0cmal%29%20-%20%D0%9C%D0%B5%D0%BD%D1%8E%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="Меню (Обзор)" width="200"></a>
 
 Нижняя панель соединяет главную, меню, AI, группу и профиль. Нужный инструмент можно найти по названию. В режиме редактирования ярлыки можно переставить так, чтобы часто используемые разделы были под рукой. Сброс возвращает исходное расположение.
 
 #### Редактор расписания
 
+<a href="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/Schedule%20Editor%20-%20C%C9%99dv%C9%99li%20redakt%C9%99%20et%20-%20%D0%A0%D0%B5%D0%B4%D0%B0%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Редактирование расписания" width="200"></a>
+
 Сначала укажите дисциплины и преподавателей, затем часы, лимиты пропусков и правила списания баллов. Распределите занятия по дням верхней и нижней недели. Для каждой пары задаются преподаватель, вид занятия, время и аудитория. Если недели похожи, можно скопировать верхнюю и изменить только отличающиеся пары.
 
 #### Расписание на неделю
+
+<a href="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg"><img src="./screenshots/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E/Weekly%20Schedule%20-%20H%C9%99ft%C9%99lik%20c%C9%99dv%C9%99l%20-%20%D0%A0%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B4%D0%B5%D0%BB%D1%8E.jpg" alt="Расписание на неделю" width="200"></a>
 
 Переключайтесь между верхней и нижней неделями, чтобы сравнить занятия в один и тот же день. Здесь удобно сверять лекции, семинары, лабораторные, преподавателей и время. При просмотре чужого расписания заголовок указывает, чьи занятия открыты.
 
@@ -578,9 +696,13 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Расписания группы
 
+<a href="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F/All%20Schedules%20-%20B%C3%BCt%C3%BCn%20c%C9%99dv%C9%99ll%C9%99r%20-%20%D0%92%D1%81%D0%B5%20%D1%80%D0%B0%D1%81%D0%BF%D0%B8%D1%81%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Все расписания" width="200"></a>
+
 Выберите одногруппника, чтобы предварительно просмотреть его расписание. Общее расписание помогает избежать повторного ввода одинаковых пар. Страница отдельно поясняет, когда группа не выбрана, список пуст или на устройстве нет сохранённой копии для просмотра без сети.
 
 #### Лимиты пропусков
+
+<a href="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg"><img src="./screenshots/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2/Absence%20Limits%20-%20Qay%C4%B1b%20limitl%C9%99ri%20-%20%D0%9B%D0%B8%D0%BC%D0%B8%D1%82%D1%8B%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2.jpg" alt="Лимиты пропусков" width="200"></a>
 
 В разделе лимитов указано, сколько часов можно пропустить по каждому предмету и как пропуски влияют на баллы.
 
@@ -588,6 +710,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 ### Экзамены и учебные инструменты
 
 #### Даты экзаменов
+
+<a href="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg"><img src="./screenshots/Exam%20Dates%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2/Exam%20Dates%20%28Overview%29%20-%20%C4%B0mtahan%20tarixl%C9%99ri%20%28%C4%B0cmal%29%20-%20%D0%94%D0%B0%D1%82%D1%8B%20%D1%8D%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%20%28%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%29.jpg" alt="Даты экзаменов (Обзор)" width="200"></a>
 
 Запись об экзамене может относиться к одному или нескольким предметам. В ней указываются вид экзамена, дата, время и аудитория. Со страницы подробностей можно перейти к прикреплённым тестам и материалам. Автор может изменить или удалить запись. Доступность некоторых связей и функций обмена зависит от подписки.
 
@@ -597,9 +721,13 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Библиотека экзаменационных материалов
 
+<a href="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg"><img src="./screenshots/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B/Exam%20Materials%20-%20%C4%B0mtahan%20materiallar%C4%B1%20-%20%D0%AD%D0%BA%D0%B7%D0%B0%D0%BC%D0%B5%D0%BD%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B5%20%D0%BC%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B.jpg" alt="Экзаменационные материалы" width="200"></a>
+
 Ищите материалы в подборке группы или общем каталоге. В карточке видны автор, файлы и связанный тест, если он есть. Закладка помогает снова найти материал, а загрузка файлов позволяет открыть их без интернета. В профиле библиотеки отдельно доступны публикации, закладки, локальные копии и заявки со статусом рассмотрения.
 
 #### Каталог тестов, тренировка и результаты
+
+<a href="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg"><img src="./screenshots/Quizzes%20-%20Quizl%C9%99r%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B/Quizzes%20%28Question%29%20-%20Quizl%C9%99r%20%28Sual%29%20-%20%D0%A2%D0%B5%D1%81%D1%82%D1%8B%20%28%D0%92%D0%BE%D0%BF%D1%80%D0%BE%D1%81%29.jpg" alt="Тесты (Вопрос)" width="200"></a>
 
 Открыв тест, выберите обучение или экзамен. Можно пройти все вопросы, случайную выборку, отдельную часть или конкретные номера. Настраиваются порядок, ограничение времени и момент показа ответа. Есть задания с несколькими вариантами, на сопоставление и с вводом кода. После завершения доступны верные, неверные и пропущенные ответы. Профиль объединяет попытки, средний и лучший результаты, закладки и загруженные тесты.
 
@@ -609,6 +737,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Самостоятельные работы
 
+<a href="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg"><img src="./screenshots/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B/Assignments%20-%20S%C9%99rb%C9%99st%20i%C5%9Fl%C9%99r%20-%20%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B.jpg" alt="Самостоятельные работы" width="200"></a>
+
 Для работы можно указать дисциплину, название, задание, даты начала и окончания и прикрепить файлы. Ищите по доступным работам или просматривайте только свои, отмечая выполненные. В подробностях видны автор, содержание и доступные вложения. Личные работы, локальные записи и загрузки для просмотра без сети имеют отдельные отметки.
 
 #### Учебные карточки
@@ -617,13 +747,19 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Калькулятор средневзвешенного балла
 
+<a href="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg"><img src="./screenshots/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0/GPA%20Calculator%20-%20%C3%9COMG%20hesablamas%C4%B1%20-%20%D0%9A%D0%B0%D0%BB%D1%8C%D0%BA%D1%83%D0%BB%D1%8F%D1%82%D0%BE%D1%80%20%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%B1%D0%B0%D0%BB%D0%BB%D0%B0.jpg" alt="Калькулятор среднего балла" width="200"></a>
+
 Введите кредиты и оценку по каждому предмету. Калькулятор умножает каждую учтённую оценку на её кредиты, складывает произведения и делит сумму на общее число учтённых кредитов. Поэтому изменение оценки по предмету с большим числом кредитов сильнее влияет на средний балл. Очистку данных нужно подтвердить.
 
 #### Кредиты и расчёт стоимости
 
+<a href="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg"><img src="./screenshots/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC/Course%20Credits%20-%20F%C9%99nn%20kreditl%C9%99ri%20-%20%D0%9A%D1%80%D0%B5%D0%B4%D0%B8%D1%82%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D0%B0%D0%BC.jpg" alt="Кредиты по предметам" width="200"></a>
+
 Введите плату за обучение и число кредитов предмета, чтобы увидеть две расчётные суммы. При стоимости обучения 2400 AZN для предмета на 6 кредитов приложение покажет стоимость предмета 240 AZN и экзамена 60 AZN. Можно ввести свои числа или взять доступные данные одногруппника.
 
 #### Оценка учебного дня
+
+<a href="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg"><img src="./screenshots/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F/Daily%20Rating%20-%20G%C3%BCn%C3%BCn%20reytinqi%20-%20%D0%9E%D1%86%D0%B5%D0%BD%D0%BA%D0%B0%20%D0%B4%D0%BD%D1%8F.jpg" alt="Оценка дня" width="200"></a>
 
 Оцените учебный день звёздами и при желании добавьте короткую заметку. Возможность поставить оценку зависит от расписания и времени. Для праздников, воскресений и дней без занятий предусмотрены пояснения. В недельном сравнении виден личный средний балл, а при наличии доступа — средний балл группы и число голосов.
 
@@ -632,9 +768,13 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### EST AI
 
+<a href="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg"><img src="./screenshots/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA/AI%20Assistant%20-%20S%C3%BCni%20intellekt%20k%C3%B6m%C9%99k%C3%A7isi%20-%20%D0%98%D0%98-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%BD%D0%B8%D0%BA.jpg" alt="ИИ-помощник" width="200"></a>
+
 Начните с предложенного вопроса или введите свой. К сообщению можно приложить изображение, поддерживаемый файл или голосовую запись. В истории можно найти предыдущий разговор, начать новый или удалить старый. Счётчик показывает оставшийся дневной лимит. Для записи голоса нужен доступ к микрофону.
 
 #### Групповой чат и сведения о беседе
+
+<a href="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg"><img src="./screenshots/Group%20Chat%20-%20Qrup%20s%C3%B6hb%C9%99ti%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82/Group%20Chat%20%28Conversation%29%20-%20Qrup%20s%C3%B6hb%C9%99ti%20%28S%C3%B6hb%C9%99t%29%20-%20%D0%93%D1%80%D1%83%D0%BF%D0%BF%D0%BE%D0%B2%D0%BE%D0%B9%20%D1%87%D0%B0%D1%82%20%28%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%29.jpg" alt="Групповой чат (Переписка)" width="200"></a>
 
 Перед вступлением в доступный чат можно ознакомиться с правилами. На сообщения можно отвечать, копировать текст, отправлять изображения, голосовые записи, файлы и тесты. Поиск помогает найти старую переписку. В сведениях о сообщении виден статус прочтения, а в сведениях о группе — участники и общие медиафайлы. Доступные варианты удаления и жалобы зависят от автора сообщения.
 
@@ -644,6 +784,8 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Список дел
 
+<a href="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg"><img src="./screenshots/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB/To-do%20List%20-%20Tap%C5%9F%C4%B1r%C4%B1qlar%20-%20%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%B4%D0%B5%D0%BB.jpg" alt="Список дел" width="200"></a>
+
 Укажите название задачи, заметку и при необходимости время начала и окончания. Переключайтесь между всеми, активными, завершёнными и назначенными на время делами. Просроченные задачи и дела без времени отмечены по-разному. Задачу можно завершить, отредактировать или удалить с подтверждением.
 
 #### События
@@ -652,21 +794,31 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Бюджет и редактор операций
 
+<a href="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg"><img src="./screenshots/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82/Student%20Budget%20-%20T%C9%99l%C9%99b%C9%99%20b%C3%BCdc%C9%99si%20-%20%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%B1%D1%8E%D0%B4%D0%B6%D0%B5%D1%82.jpg" alt="Студенческий бюджет" width="200"></a>
+
 Записывайте доход или расход, указывая сумму, название, категорию и дату. Проверяйте баланс за выбранный месяц или за весь период. Разбивка по категориям показывает основные статьи расходов. Если задать месячный лимит, появится остаток или сумма перерасхода. Старую операцию можно найти, исправить или удалить.
 
 #### Погода
+
+<a href="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg"><img src="./screenshots/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B/Weather%20Forecast%20-%20Hava%20proqnozu%20-%20%D0%9F%D1%80%D0%BE%D0%B3%D0%BD%D0%BE%D0%B7%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D1%8B.jpg" alt="Прогноз погоды" width="200"></a>
 
 Проверьте текущую погоду, температуру, дневной минимум и максимум для города, связанного с вашим вузом. Выберите день, чтобы увидеть почасовой прогноз. График переключается между почасовыми значениями и обзором на пять дней.
 
 #### Математическая игра
 
+<a href="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg"><img src="./screenshots/Math%20Game%20-%20Riyaziyyat%20oyunu%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0/Math%20Game%20%28Gameplay%29%20-%20Riyaziyyat%20oyunu%20%28Oyun%20gedi%C5%9Fi%29%20-%20%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B8%D0%B3%D1%80%D0%B0%20%28%D0%98%D0%B3%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81%29.jpg" alt="Математическая игра (Игровой процесс)" width="200"></a>
+
 Выберите правильный результат до окончания времени. В игре 50 уровней. Ошибка или истечение времени завершает попытку. На экране результата видны достигнутый уровень, число верных ответов и личный рекорд. Отсюда же можно начать заново.
 
 #### Новости
 
+<a href="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/News%20-%20X%C9%99b%C9%99rl%C9%99r%20-%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Новости" width="200"></a>
+
 Просматривайте объявления и открывайте заинтересовавшие записи для подробного чтения. В карточках могут отображаться изображение и метка. Ранее загруженные новости могут оставаться доступными без сети. Для пустой ленты и ошибки загрузки предусмотрены разные сообщения.
 
 #### Уведомления и напоминания
+
+<a href="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F/Notifications%20-%20Bildiri%C5%9Fl%C9%99r%20-%20%D0%A3%D0%B2%D0%B5%D0%B4%D0%BE%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg" alt="Уведомления" width="200"></a>
 
 В центре уведомлений виден счётчик непрочитанных и записи, сгруппированные по датам. Напоминания охватывают предстоящие и начинающиеся пары, расписание на сегодня и завтра, а также экзамены. Для получения сигналов на телефоне нужны разрешение устройства и включённая категория уведомлений.
 
@@ -679,9 +831,13 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### Настройки и управление аккаунтом
 
+<a href="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg"><img src="./screenshots/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8/Settings%20-%20Parametrl%C9%99r%20-%20%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg" alt="Настройки" width="200"></a>
+
 Выберите азербайджанский, английский или русский язык интерфейса и светлую, тёмную или системную тему. Уведомления настраиваются общим переключателем и по категориям. В разделе аккаунта можно изменить пароль или начать удаление учётной записи. Удаление требует нескольких подтверждений.
 
 #### Частые вопросы
+
+<a href="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg"><img src="./screenshots/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B/FAQ%20-%20Tez-tez%20veril%C9%99n%20suallar%20-%20%D0%A7%D0%B0%D1%81%D1%82%D0%BE%20%D0%B7%D0%B0%D0%B4%D0%B0%D0%B2%D0%B0%D0%B5%D0%BC%D1%8B%D0%B5%20%D0%B2%D0%BE%D0%BF%D1%80%D0%BE%D1%81%D1%8B.jpg" alt="Часто задаваемые вопросы" width="200"></a>
 
 Просмотрите вопросы о расписании, аккаунте, группе, технических проблемах и AI или введите ключевое слово в поиск. Нажмите на вопрос, чтобы раскрыть ответ. Если подходящего ответа нет, отсюда можно перейти в поддержку.
 
@@ -691,13 +847,19 @@ Tələbə+ — приложение для Android, рассчитанное н�
 
 #### О проекте
 
+<a href="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg"><img src="./screenshots/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8/About%20-%20Haqq%C4%B1m%C4%B1zda%20-%20%D0%9E%20%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B8.jpg" alt="О приложении" width="200"></a>
+
 Здесь собраны история проекта, его цели и ценности, обзор основных возможностей и сведения о версии. Из раздела контактов можно перейти в поддержку, к условиям использования и политике конфиденциальности.
 
 #### Политика конфиденциальности
 
+<a href="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg"><img src="./screenshots/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/Privacy%20Policy%20-%20M%C9%99xfilik%20siyas%C9%99ti%20-%20%D0%9F%D0%BE%D0%BB%D0%B8%D1%82%D0%B8%D0%BA%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B8%D0%B4%D0%B5%D0%BD%D1%86%D0%B8%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8.jpg" alt="Политика конфиденциальности" width="200"></a>
+
 Документ охватывает сведения об аккаунте и учёбе, групповые чаты, диалоги с помощником, разрешения устройства и обращения с жалобами. Отдельные разделы посвящены хранению данных, безопасности и правам пользователя. С вопросом о своих данных можно перейти в поддержку.
 
 #### Условия использования
+
+<a href="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg"><img src="./screenshots/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F/Terms%20of%20Use%20-%20%C4%B0stifad%C9%99%20%C5%9F%C9%99rtl%C9%99ri%20-%20%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%20%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg" alt="Условия использования" width="200"></a>
 
 Условия охватывают регистрацию, бесплатные возможности и Premium, пользовательские материалы и правила общения. Отдельно рассматриваются тесты и экзаменационные материалы, интеллектуальная собственность, модерация и ограничения аккаунта. Из документа можно открыть политику конфиденциальности.
 
